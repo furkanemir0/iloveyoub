@@ -58,7 +58,7 @@ body {
     position: absolute;
     z-index: 5;
     left: 50%;
-    top: 49%;
+    top: 43%;
     width: 100%;
     text-align: center;
     transform: translate3d(-50%, -50%, 0) scale(0.94);
